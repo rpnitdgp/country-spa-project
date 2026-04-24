@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Country SPA</title>
+  <style>
+    body { font-family: Arial; margin: 30px; }
+    input { padding: 8px; width: 250px; margin-bottom: 15px; }
+    li { margin: 5px 0; }
+  </style>
+</head>
+<body>
+
+<h2>Countries</h2>
+
+<input type="text" id="search" placeholder="Search country..." />
+
+<ul id="list"></ul>
+
+<h2>Add Country</h2>
+
+<input type="text" id="name" placeholder="Country name" />
+<input type="text" id="capital" placeholder="Capital" />
+<button onclick="addCountry()">Add</button>
+
+<hr>
+<script src="app.js"></script>
+
+</body>
+</html>
